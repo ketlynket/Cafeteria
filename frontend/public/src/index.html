@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cafeteria</title>
+<link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+<nav>
+    <img src="./assets/Caf%C3%A9.png" alt="logo">
+
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#quem-somos">Quem somos nós</a></li>
+        <li><a href="#cardapio">Cardapio</a></li>
+        <li><a href="./login.html">Login</a></li>
+        <li><a class="cart-link" href="#carrinho" aria-label="Carrinho">🛒 <span>Carrinho</span></a></li>
+    </ul>
+
+    <div class="Buscar">
+        <input type="text" id="busca" placeholder="Buscar...">
+        <button id="btnBuscar">Buscar</button>
+    </div>
+</nav>
+
+<div class="carousel" id="carousel">
+    <img src="./assets/graosdecafe.jpg" class="active" alt="graodecafe">
+    <img src="./assets/cafeemgrao.jpg" alt="cagemegrao">
+    <img src="./assets/tiposdegraos.jpg" alt="tipodegrao">
+    <img src="./assets/cookies.png" alt="Cookies">
+
+    <div class="carousel-buttons">
+        <button onclick="prevSlide()">&#10094;</button>
+        <button onclick="nextSlide()">&#10095;</button>
+    </div>
+</div>
+
+<section class="about" id="quem-somos">
+    <h2>Quem somos nós</h2>
+    <p>Somos uma cafeteria feita para quem gosta de uma pausa tranquila, com café fresquinho, doces saborosos e atendimento acolhedor. Nosso espaço foi pensado para você aproveitar bons sabores, encontrar pessoas queridas e levar mais aconchego para o seu dia.</p>
+</section>
+
+<section class="container" id="cardapio">
+    <h2>Nossos Produtos</h2>
+
+    <div class="produtos">
+        <div class="card">
+            <div class="card-images">
+                <img class="principal" src="./assets/cafe.jpg" alt="Cafe tradicional">
+                <img class="secundario" src="./assets/cafeemgrao.jpg" alt="Cafe com graos">
+            </div>
+            <div class="card-body">
+                <h5>Cafe Tradicional</h5>
+                <p>Cafe quente e fresquinho feito na hora</p>
+                <p class="price">R$ 8,90</p>
+                <button class="btnComprar" data-nome="Cafe Tradicional" data-preco="8.90">Adicionar</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-images">
+                <img class="principal" src="./assets/express.jpg" alt="Expresso">
+                <img class="secundario" src="./assets/expre.jpg" alt="Cafe expresso">
+            </div>
+            <div class="card-body">
+                <h5>Expresso</h5>
+                <p>Cafe expresso forte e encorpado</p>
+                <p class="price">R$ 7,90</p>
+                <button class="btnComprar" data-nome="Expresso" data-preco="7.90">Adicionar</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-images">
+                <img class="principal" src="./assets/cookieoriginal.jpg" alt="Cookies">
+                <img class="secundario" src="./assets/ccoo.jpg" alt="Cookies com cafe">
+            </div>
+            <div class="card-body">
+                <h5>Cookies</h5>
+                <p>Cookies crocantes com gotas de chocolate</p>
+                <p class="price">R$ 9,90</p>
+                <button class="btnComprar" data-nome="Cookies" data-preco="9.90">Adicionar</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-images">
+                <img class="principal" src="./assets/cheesecake.jpg" alt="Cheesecake">
+                <img class="secundario" src="./assets/chess.jpeg" alt="Cheesecake">
+            </div>
+            <div class="card-body">
+                <h5>Cheesecake</h5>
+                <p>Fatia cremosa para acompanhar seu cafe</p>
+                <p class="price">R$ 16,90</p>
+                <button class="btnComprar" data-nome="Cheesecake" data-preco="16.90">Adicionar</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-images">
+                <img class="principal" src="./assets/capuccino2.jpg" alt="Cappuccino">
+                <img class="secundario" src="./assets/capuccino.jpg" alt="Cappuccino com cafe">
+            </div>
+            <div class="card-body">
+                <h5>Cappuccino</h5>
+                <p>Cremoso, suave e perfeito para uma pausa</p>
+                <p class="price">R$ 12,90</p>
+                <button class="btnComprar" data-nome="Cappuccino" data-preco="12.90">Adicionar</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-images">
+                <img class="principal" src="./assets/mocha.jpg" alt="Mocha">
+                <img class="secundario" src="./assets/mocha2.jpg" alt="Mocha cremoso">
+            </div>
+            <div class="card-body">
+                <h5>Mocha</h5>
+                <p>Cafe com leite cremoso e chocolate</p>
+                <p class="price">R$ 14,90</p>
+                <button class="btnComprar" data-nome="Mocha" data-preco="14.90">Adicionar</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-images">
+                <img class="principal" src="./assets/latte.jpg" alt="Latte">
+                <img class="secundario" src="./assets/latte1.jpg" alt="Latte cremoso">
+            </div>
+            <div class="card-body">
+                <h5>Latte</h5>
+                <p>Cafe suave com bastante leite vaporizado</p>
+                <p class="price">R$ 13,90</p>
+                <button class="btnComprar" data-nome="Latte" data-preco="13.90">Adicionar</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-images">
+                <img class="principal" src="./assets/cookie1.jpg" alt="Cookie recheado">
+                <img class="secundario" src="./assets/cookierecheado.jpg" alt="Cookie com graos de cafe">
+            </div>
+            <div class="card-body">
+                <h5>Cookie Recheado</h5>
+                <p>Cookie macio com recheio de chocolate</p>
+                <p class="price">R$ 11,90</p>
+                <button class="btnComprar" data-nome="Cookie Recheado" data-preco="11.90">Adicionar</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="carrinho" id="carrinho">
+    <h2>🛒 Carrinho</h2>
+    <p class="retirada">Nao temos entrega. Os pedidos devem ser retirados na cafeteria.</p>
+
+    <div id="itensCarrinho" class="itens-carrinho">
+        <p>Seu carrinho esta vazio.</p>
+    </div>
+
+    <div class="total">
+        Total: <span id="totalCarrinho">R$ 0,00</span>
+    </div>
+
+    <button id="finalizarPedido">Finalizar pedido</button>
+    <p id="mensagemPedido" class="mensagem-pedido"></p>
+</section>
+
+<script src="./js/script.js"></script>
+</body>
+</html>

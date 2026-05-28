@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Finalizar compra - Cafeteria</title>
+<link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+<nav>
+    <img src="./assets/Caf%C3%A9.png" alt="logo">
+
+    <ul>
+        <li><a href="./index.html">Home</a></li>
+        <li><a href="./index.html#cardapio">Cardapio</a></li>
+        <li><a href="./login.html">Login</a></li>
+        <li><a class="cart-link" href="./index.html#carrinho">🛒 <span>Carrinho</span></a></li>
+    </ul>
+</nav>
+
+<main class="checkout-page">
+    <section class="checkout-box">
+        <h1>Finalizar compra</h1>
+        <p class="retirada">Nao temos entrega. O pedido deve ser retirado na cafeteria.</p>
+
+        <div id="resumoCompra" class="itens-carrinho">
+            <p>Nenhum item no pedido.</p>
+        </div>
+
+        <div class="total">
+            Total: <span id="totalCompra">R$ 0,00</span>
+        </div>
+
+        <form class="checkout-form">
+            <label for="nomeCliente">Nome</label>
+            <input type="text" id="nomeCliente" placeholder="Seu nome">
+
+            <label for="telefoneCliente">Telefone</label>
+            <input type="tel" id="telefoneCliente" placeholder="(00) 00000-0000">
+
+            <label for="pagamento">Forma de pagamento</label>
+            <select id="pagamento">
+                <option>Pix</option>
+                <option>Cartao</option>
+                <option>Dinheiro na retirada</option>
+            </select>
+
+            <button type="submit">Confirmar pedido</button>
+        </form>
+
+        <p id="mensagemCompra" class="mensagem-pedido"></p>
+    </section>
+</main>
+
+<script src="./js/compra.js"></script>
+</body>
+</html>
